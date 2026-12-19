@@ -112,34 +112,42 @@ button:hover {
 }
 
 .hero {
-    text-align: center;
-    padding: 60px 20px;
-    background-color: #eaf4ff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 8%;
+    min-height: 500px;
 }
 
-.hero h1 {
-    font-size: 40px;
+.hero-content {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 42px;
     margin-bottom: 20px;
 }
 
-.hero p {
-    max-width: 750px;
-    margin: 0 auto 30px;
+.hero-content p {
     font-size: 18px;
     line-height: 1.6;
+    margin-bottom: 25px;
 }
 
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
+.hero-image {
+    flex: 1;
 }
 
-.hero img {
+.hero-image img {
     width: 100%;
-    max-width: 600px;
-    margin: 35px auto 0;
+    max-width: 400px;
+    max-height: 350px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-left: auto;
 }
 
 .about {
@@ -547,6 +555,18 @@ button:hover {
 }
 
 @media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-image img {
+        margin: auto;
+    }
     .testimonial-container {
         grid-template-columns: 1fr;
     }
